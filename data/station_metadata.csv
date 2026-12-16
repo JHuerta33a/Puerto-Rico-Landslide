@@ -1,0 +1,19 @@
+station,latitude,longitude,file,distribution_probes,series_probes
+Adjuntas,18.147,-66.765,Adjuntas.csv,wc4_80cm,wc4_80cm
+Añasco,18.294,-67.051,Anasco.csv,wc4_100cm,wc4_100cm
+Barranquitas,18.166,-66.3,Barranquitas.csv,wc4_100cm,wc4_100cm
+Cayey,18.109,-66.151,Cayey.csv,wc4_84cm,wc4_84cm
+Ciales,18.312,-66.469,Ciales.csv,wc4_90cm,wc4_90cm
+Lares,18.248,-66.881,Lares.csv,wc4_88cm,wc4_88cm
+Maricao,18.174,-67.031,Maricao.csv,wc4_130cm,wc4_130cm
+Maunabo,18.035,-65.91,Maunabo.csv,wc4_110cm,wc4_110cm
+Mayagüez,18.22,-67.144,Mayaguez.csv,wc4_80cm,wc4_80cm
+Naguabo,18.255,-65.794,Naguabo.csv,wc4_100cm,wc4_100cm
+Naranjito,18.296,-66.246,Naranjito.csv,wc4_100cm,"wc4_88cm,wc4_100cm"
+Orocovis,18.177,-66.415,Orocovis.csv,wc4_100cm,wc4_100cm
+Ponce,18.083,-66.66,Ponce.csv,wc4_100cm,wc4_100cm
+San Lorenzo,18.089,-66.002,San Lorenzo.csv,wc4_70cm,wc4_70cm
+Toro Negro,18.158,-66.565,Toro Negro.csv,"wc5_100cm,wc4_100cm","wc5_100cm,wc4_100cm"
+Utuado,18.28,-66.661,Utuado.csv,wc4_72cm,wc4_72cm
+Yabucoa,18.11,-65.856,Yabucoa.csv,wc4_100cm,wc4_100cm
+Yauco,18.139,-66.881,Yauco.csv,"wc4_127cm,wc4_100cm","wc4_127cm,wc4_100cm"

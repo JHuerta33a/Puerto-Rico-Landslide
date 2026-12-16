@@ -1,0 +1,189 @@
+station,report_id,link_basis,distance_km,distance_source,station_status,use_for_series
+Adjuntas,34.3,station field,6.25,published,station record,True
+Adjuntas,48,station field,6.77,published,station record,True
+Adjuntas,100,station field,4.54,published,station record,True
+Adjuntas,133,station field,7.33,published,station record,False
+Adjuntas,138,station field,7.97,published,station record,False
+Adjuntas,156,station field,8.28,published,station record,True
+Adjuntas,183,station field,6.442,calculated,station record,True
+Adjuntas,181,station field,9.99,published,station record,True
+Adjuntas,188,station field,9.254,calculated,station record,True
+Adjuntas,197,station field,8.73,published,station record,True
+Añasco,1,station field,6.37,published,not installed (note),True
+Añasco,2,station field,4.42,published,not installed (note),True
+Añasco,10,station field,7.1,published,not installed (note),True
+Añasco,24,station field,8.95,published,not installed (note),True
+Añasco,32,station field,5.35,published,not installed (note),True
+Añasco,34,station field,7.5,published,not installed (note),True
+Añasco,36,station field,0.91,published,not installed (note),True
+Añasco,83,note,8.167,calculated,not installed (note),False
+Añasco,90,station field,7.31,published,not installed (note),False
+Añasco,83.1,station field,7.39,published,not installed (note),False
+Añasco,151,station field,8.6,published,not installed (note),True
+Añasco,160,station field,7.95,published,not installed (note),True
+Añasco,203,station field,8.22,published,not installed (note),True
+Añasco,212,station field,8.89,published,not installed (note conflicts with Table 5),True
+Barranquitas,215,station field,5.46,published,not installed (note),True
+Barranquitas,30,station field,9.22,published,station record,True
+Barranquitas,51,station field,1.92,published,station record,True
+Barranquitas,51.1,station field,7.84,published,station record,True
+Barranquitas,65,station field,8.06,published,station record,True
+Barranquitas,86,station field,6.45,published,station record,True
+Barranquitas,103,station field,9.32,published,station record,False
+Barranquitas,216,station field,7.4,published,station record,True
+Barranquitas,205,station field,8.94,published,station record,False
+Barranquitas,210,station field,9.15,published,station record,True
+Cayey,77,station field,7.16,published,station record,True
+Cayey,87,station field,2.33,published,station record,True
+Cayey,94,station field,3.7,published,station record,True
+Cayey,94.1,station field,3.83,published,station record,True
+Cayey,103,station field,8.59,published,station record,True
+Cayey,136,station field,8.14,published,station record,True
+Cayey,186,station field,0.214,calculated,station record,True
+Cayey,185,station field,8.194,calculated,station record,True
+Cayey,210,station field,9.25,published,station record,False
+Ciales,5,station field,3.06,published,not installed (note),True
+Ciales,26,station field,8.91,published,no data (note),True
+Ciales,33,station field,0.4,published,station record,True
+Ciales,39,station field,4.04,published,station record,True
+Ciales,45,station field,4.18,published,station record,True
+Ciales,58,station field,9.77,published,station record,True
+Ciales,62,station field,8.4,published,station record,True
+Ciales,79,station field,9.2,published,station record,True
+Ciales,102,station field,9.01,published,station record,True
+Ciales,140,station field,9.29,published,station record,True
+Lares,3,station field,6.57,published,not installed (note),True
+Lares,34.4,station field,2.81,published,station record,True
+Lares,97,station field,2.27,published,station record,True
+Lares,118,station field,1.66,published,station record,True
+Lares,125,station field,9.38,published,station record,True
+Lares,128,station field,8.88,published,station record,True
+Lares,133,station field,9.93,published,station record,True
+Lares,139,station field,7.69,published,station record,True
+Lares,149,station field,7.98,published,station record,True
+Lares,152,station field,9.27,published,station record,False
+Lares,155,station field,5.41,published,station record,True
+Lares,163,station field,9.81,published,station record,False
+Lares,198,station field,6.592,calculated,station record,True
+Maricao,9,station field,6.64,published,station record,True
+Maricao,28,station field,6.21,published,station record,True
+Maricao,40.2,station field,4.26,published,station record,True
+Maricao,67,station field,9.32,published,station record,True
+Maricao,69,station field,9.9,published,station record,True
+Maricao,83,station field,9.12,published,station record,True
+Maricao,84,station field,2.39,published,station record,True
+Maricao,90,station field,9.94,published,station record,True
+Maricao,92,station field,2.35,published,station record,True
+Maricao,96,station field,2.94,published,station record,True
+Maricao,83.1,station field,6.5,published,station record,True
+Maricao,113,station field,9.78,published,station record,True
+Maricao,115,station field,7.15,published,station record,True
+Maricao,117,station field,9.75,published,station record,True
+Maricao,122,station field,1.19,published,station record,True
+Maricao,122.1,station field,2.49,published,station record,True
+Maricao,130,station field,9.33,published,station record,True
+Maricao,141,station field,0.62,published,station record,True
+Maricao,147,station field,9.43,published,station record,True
+Maricao,152,station field,8.67,published,station record,True
+Maricao,163,station field,8.79,published,station record,True
+Maricao,166,station field,7.11,published,station record,True
+Maricao,167,station field,9.61,published,station record,True
+Maricao,178,station field,3.56,published,station record,True
+Maricao,204,station field,4.37,calculated,station record,True
+Maunabo,81,station field,2.94,published,station record,True
+Maunabo,112,station field,7.29,published,station record,False
+Maunabo,165,station field,1.9,published,station record,True
+Maunabo,169,station field,1.29,published,station record,True
+Maunabo,190,station field,9.61,published,station record,False
+Maunabo,195.1,station field,8.06,calculated,station record,True
+Mayagüez,2,station field,8.91,published,not installed (note),False
+Mayagüez,29,station field,2.38,published,not installed (note),True
+Mayagüez,32,station field,7.56,published,not installed (note),False
+Mayagüez,34,station field,8.54,published,not installed (note),False
+Mayagüez,67,station field,3.66,published,not installed (note),False
+Mayagüez,83,note,5.665,calculated,not installed (note),False
+Mayagüez,90,note,6.011,calculated,not installed (note),False
+Mayagüez,83.1,note,9.505,calculated,not installed (note),False
+Mayagüez,117,station field,3.24,published,not installed (note),False
+Mayagüez,147,note,3.617,calculated,not installed (note),False
+Mayagüez,167,note,5.006,calculated,not installed (note),False
+Naguabo,49,station field,9.05,published,station record,True
+Naguabo,66,station field,0.1,published,station record,True
+Naguabo,88,station field,8.44,published,station record,True
+Naguabo,88.1,station field,1.04,published,station record,True
+Naranjito,12,station field,3.6,published,not installed (note),True
+Naranjito,30,station field,8.81,published,not installed (note),False
+Naranjito,43,station field,3.16,published,station record,True
+Naranjito,42,station field,1.2,published,station record,True
+Naranjito,44.1,station field,4.9,published,station record,True
+Naranjito,44.2,station field,4.94,published,station record,True
+Naranjito,44.3,station field,5.29,published,station record,True
+Naranjito,47,station field,5.88,published,station record,True
+Naranjito,85,station field,2.74,published,station record,True
+Naranjito,99,station field,9.38,published,station record,True
+Naranjito,134,station field,9.59,published,station record,True
+Naranjito,137,station field,7.68,published,station record,True
+Naranjito,189,station field,8.38,published,no valid local window,True
+Naranjito,193,station field,2.152,calculated,station record,True
+Naranjito,199,station field,6.44,calculated,station record,True
+Naranjito,200,station field,6.259,calculated,station record,True
+Naranjito,205,station field,6.79,published,station record,True
+Ponce,34.3,station field,8.21,published,not installed (note),False
+Ponce,34.2,station field,2.55,published,not installed (note),True
+Ponce,46,station field,3.8,published,not installed (note),False
+Ponce,48,station field,8.59,published,not installed (note),False
+Ponce,138,note,6.932,calculated,not installed (note),True
+Ponce,142,station field,7.72,published,not installed (note),True
+Ponce,179,station field,2.28,published,not installed (note),True
+Ponce,179.1,station field,3.13,published,not installed (note),True
+Ponce,183,note,9.957,calculated,not installed (note),False
+Ponce,180,station field,8.36,published,not installed (note),True
+Ponce,188,note,5.364,calculated,not installed (note),False
+San Lorenzo,101,station field,7.26,published,station record,True
+San Lorenzo,110,station field,4.17,published,station record,True
+San Lorenzo,112,station field,5.85,published,station record,True
+San Lorenzo,119,station field,7.59,published,station record,True
+San Lorenzo,123,station field,7.25,published,station record,True
+San Lorenzo,146,station field,4.11,published,station record,True
+San Lorenzo,161,station field,5.12,published,station record,True
+San Lorenzo,190,station field,4.1,published,station record,True
+Toro Negro,6,station field,5.42,published,no data (note),True
+Toro Negro,7,station field,8.04,published,no data (note),True
+Toro Negro,46,station field,9.55,published,station record,True
+Toro Negro,53,station field,8.59,published,station record,True
+Toro Negro,60,station field,9.33,published,station record,True
+Toro Negro,63.4,station field,5.19,published,station record,True
+Toro Negro,64,station field,9.08,published,station record,True
+Toro Negro,71,station field,8.9,published,station record,True
+Toro Negro,72,station field,7.12,published,station record,True
+Toro Negro,89,station field,9.2,published,station record,False
+Toro Negro,114,station field,4.73,published,station record,True
+Toro Negro,153,station field,8.55,published,station record,True
+Toro Negro,157,station field,4.31,published,station record,True
+Toro Negro,174,station field,5.78,published,station record,True
+Toro Negro,175,station field,4.44,published,station record,True
+Toro Negro,182,station field,4.06,published,station record,True
+Utuado,4.1,station field,9.09,published,before local record,True
+Utuado,4.2,station field,7.31,published,before local record,True
+Utuado,27,station field,1.38,published,station record,True
+Utuado,37,station field,4.18,published,station record,True
+Utuado,91,station field,5.85,published,station record,True
+Utuado,89,station field,8.28,published,station record,True
+Utuado,95,station field,2.12,published,station record,True
+Utuado,126,station field,6.14,published,station record,True
+Utuado,126.1,station field,8.05,published,station record,True
+Utuado,143,station field,9.81,published,station record,True
+Utuado,171,station field,2.72,published,station record,True
+Yabucoa,81,station field,8.61,published,not installed (note),False
+Yabucoa,112,note,9.715,calculated,not installed (note),False
+Yabucoa,165,note,8.739,calculated,not installed (note),False
+Yabucoa,169,note,8.668,calculated,not installed (note),False
+Yabucoa,195.1,note,8.75,calculated,not installed (note),False
+Yauco,69,station field,6.38,published,not installed (Table 5),False
+Yauco,128,station field,3.58,published,not installed (Table 5),False
+Yauco,130,station field,6.98,published,not installed (Table 5),False
+Yauco,133,note,6.803,calculated,not installed (note),False
+Yauco,139,station field,4.8,published,not installed (Table 5),False
+Yauco,170,station field,6.59,published,not installed (Table 5),True
+Yauco,181,station field,4.63,published,not installed (Table 5),False
+Yauco,197,station field,9.12,published,station record,False

@@ -1,6 +1,6 @@
 """Render both time windows for every inventory report, keeping gaps visible."""
 
-from model import a, out as output_dir
+from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 import matplotlib
 
@@ -9,26 +9,14 @@ import matplotlib.pyplot as plt
 import pandas as pd
 import numpy as np
 
-out = output_dir / "figures" / "series"
-allrows = a.rename(
-    columns={
-        "id": "ID",
-        "date": "evento",
-        "t": "fecha",
-        "day": "día",
-        "km": "distancia",
-        "st": "estación",
-    }
-)
-groups = dict(tuple(allrows.groupby("ID", sort=False)))
+out = Path(__file__).resolve().parents[1] / "figures" / "series"
 
-months = "ene feb mar abr may jun jul ago sep oct nov dic".split()
+
+months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 colors = ["#246383", "#359491", "#af4127"]
-labs = ["Pluviómetro", "MRMS", "Saturación · sonda profunda"]
+labs = ["Rain gauge", "MRMS", "Soil saturation · deepest probe"]
 ink = "#253c40"
 muted = "#526b6c"
-for n in [7, 14]:
-    (out / f"{n}_dias").mkdir(exist_ok=True, parents=True)
 
 
 def stamp(t):
@@ -36,20 +24,17 @@ def stamp(t):
 
 
 def fmt(x, unit):
-    return "sin dato" if pd.isna(x) else f"{x:.1f}".replace(".", ",") + " " + unit
+    return "No data" if pd.isna(x) else f"{x:.1f}{unit}"
 
 
-def render(id):
-    src = groups[id].sort_values("fecha")
+def render(item):
+    id, src = item
+    src = src.sort_values("t")
     evt = src.iloc[-1]
-    date = evt.evento
-    station = evt["estación"]
-    title = f"Deslave {id} · {station or 'Sin estación asociada'}"
-    distance = (
-        f"{evt.distancia:.2f} km".replace(".", ",")
-        if station
-        else "Radio de búsqueda de 10 km"
-    )
+    date = evt.date
+    station = evt.st
+    title = f"Landslide {id} · {station or 'No associated station'}"
+    distance = f"Station distance {evt.km:.2f} km" if station else "10 km search radius"
     peak = src[["p", "m"]].max().max()
     ymax = next(
         v
@@ -58,10 +43,10 @@ def render(id):
         if (v := factor * 10**power)
         >= max(5, float(peak) * 1.04 if pd.notna(peak) else 5)
     )
-    assert evt.fecha == date
+    assert evt.t == date
     for n in [7, 14]:
         d = src.tail(n + 1)
-        x = d["día"].to_numpy()
+        x = d.day.to_numpy()
         np.testing.assert_array_equal(x, np.arange(-n, 1))
         fig, ax = plt.subplots(figsize=(11.2, 5.85))
         fig.subplots_adjust(left=0.083, right=0.913, bottom=0.24, top=0.715)
@@ -72,7 +57,7 @@ def render(id):
         right.set_ylim(0, 100)
         ax.set_yticks(np.linspace(0, ymax, 6))
         right.set_yticks(range(0, 101, 20))
-        ax.set_xticks(x, labels=[stamp(t) for t in d.fecha])
+        ax.set_xticks(x, labels=[stamp(t) for t in d.t])
         ax.grid(axis="y", color="#dde6e3", lw=0.8)
         ax.set_axisbelow(True)
         for a in (ax, right):
@@ -81,11 +66,12 @@ def render(id):
             a.tick_params(length=0, pad=7, labelsize=9, colors=muted)
         ax.spines["bottom"].set_visible(True)
         ax.spines["bottom"].set_color("#bacdc8")
-        ax.set_ylabel(
-            "Precipitación diaria (mm)", color=colors[0], fontsize=10.5, labelpad=8
-        )
+        ax.set_ylabel("Daily rainfall (mm)", color=colors[0], fontsize=10.5, labelpad=8)
         right.set_ylabel(
-            "Saturación a las 00:00 (%)", color=colors[2], fontsize=10.5, labelpad=9
+            "Soil saturation at midnight (%)",
+            color=colors[2],
+            fontsize=10.5,
+            labelpad=9,
         )
         ax.axvline(0, ls=(0, (2, 3)), lw=1, color="#75726c", zorder=1)
         ax.get_xticklabels()[-1].set_weight("bold")
@@ -93,7 +79,7 @@ def render(id):
         ax.text(
             0,
             1.025,
-            "Día 0",
+            "Day 0",
             ha="center",
             va="bottom",
             transform=ax.get_xaxis_transform(),
@@ -105,7 +91,7 @@ def render(id):
         fig.text(
             0.913,
             0.86,
-            f"{n} días previos + día del deslave",
+            f"{n} preceding days + report date",
             ha="right",
             fontsize=11,
             color=ink,
@@ -153,51 +139,56 @@ def render(id):
             ax.text(
                 0.5,
                 0.5,
-                "Sin mediciones válidas en este periodo",
+                "No valid measurements for this period",
                 transform=ax.transAxes,
                 ha="center",
                 va="center",
                 backgroundcolor="white",
                 color=muted,
             )
-        fig.text(0.083, 0.112, "Día 0", weight="bold", fontsize=10, color=ink)
+        fig.text(0.083, 0.112, "Day 0", weight="bold", fontsize=10, color=ink)
         fig.text(
             0.145,
             0.112,
             "   ·   ".join(
                 [
-                    f'Pluviómetro: {fmt(evt.p,"mm")}',
-                    f'MRMS: {fmt(evt.m,"mm")}',
-                    f'Saturación: {fmt(evt.s,"%")}',
+                    f'Rain gauge: {fmt(evt.p," mm")}',
+                    f'MRMS: {fmt(evt.m," mm")}',
+                    f'Soil saturation: {fmt(evt.s,"%")}',
                 ]
             ),
             fontsize=10,
             color=ink,
         )
         loc = (
-            "MRMS en la estación"
-            if evt["estación"]
-            else "MRMS en las coordenadas del deslave"
+            "MRMS at the station"
+            if evt.st
+            else "MRMS at the reported landslide location"
         )
         fig.text(
             0.083,
             0.058,
-            loc + "   ·   Lluvia del día completo; hora del deslave desconocida.",
+            loc
+            + "   ·   Rainfall totals cover the full day. The landslide time is unknown.",
             color=muted,
             fontsize=9,
         )
-        file = out / f"{n}_dias" / f"Caso_{id}_{n}d.png"
+        file = out / f"{n}_days" / f"Landslide_{id}_{n}d.png"
         fig.savefig(
             file,
             dpi=155,
             facecolor="white",
-            metadata={"Title": f"{title} · {n} días previos + día 0"},
+            metadata={"Title": f"{title} · {n} preceding days + day 0"},
         )
         plt.close(fig)
     return id
 
 
-if __name__ == "__main__":
+def plot_series(data):
+    for n in [7, 14]:
+        (out / f"{n}_days").mkdir(exist_ok=True, parents=True)
+
+    groups = data.groupby("id", sort=False)
     with ProcessPoolExecutor(max_workers=4) as pool:
         ids = list(pool.map(render, groups, chunksize=3))
     assert len(set(ids)) == 200

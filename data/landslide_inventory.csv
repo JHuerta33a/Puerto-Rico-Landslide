@@ -1,0 +1,201 @@
+report_id,date,latitude,longitude,confidence,location,near_station,station_1,piezometer_response_1,distance_1_km,station_2,piezometer_response_2,distance_2_km,note,thesis_page,pdf_page,page_row
+215,2020-08-08,18.116138,-66.293337,1,"Aibonito, Asomante, PR-14 km 44.0–45.0",True,Barranquitas,N/A,5.46,,N/A,,Closest station not yet installed.,242,253,1
+1,2021-07-30,18.318784,-67.104539,2,"Añasco, Route 4403, Humatas",True,Añasco,N/A,6.37,,N/A,,Closest station not yet installed.,242,253,2
+2,2021-08-25,18.258775,-67.069342,1,"Añasco, Route 406",True,Añasco,N/A,4.42,Mayagüez,N/A,8.91,Closest stations not yet installed. Third closest: Maricao.,242,253,3
+3,2021-09-21,18.291664,-66.838589,1,"Lares, Route 111 toward Utuado, near Rafael Alicea School",True,Lares,N/A,6.57,,N/A,,Closest station not yet installed.,242,253,4
+4.1,2021-09-22,18.280264,-66.746939,2,"Utuado, Route 111",True,Utuado,N/A,9.09,,N/A,,,242,253,5
+4.2,2021-09-22,18.215194,-66.673456,2,"Utuado, Route 606",True,Utuado,N/A,7.31,,N/A,,,242,253,6
+5,2021-09-28,18.286406,-66.480567,2,"Ciales, Route 615, Pozas",True,Ciales,N/A,3.06,,N/A,,Closest station not yet installed.,242,253,7
+6,2021-09-29,18.205897,-66.552931,2,"Jayuya, Route 144 km 10.7",True,Toro Negro,N/A,5.42,,N/A,,No data available.,242,253,8
+7,2021-10-17,18.214444,-66.515722,1,"Ciales, Route 149, near Hacienda Negrón",True,Toro Negro,N/A,8.04,,N/A,,No data available.,242,253,9
+8,2021-10-22,18.143047,-66.458444,2,"Villalba, Route 151",False,,N/A,,,N/A,,,242,253,10
+9,2022-02-03,18.210139,-66.981492,1,"Las Marías, Route 408, Palma Escrita",True,Maricao,no,6.64,,N/A,,,242,253,11
+10,2022-02-03,18.267489,-66.988928,1,"Las Marías, Route 119 km 44.3",True,Añasco,N/A,7.1,,N/A,,Closest station not installed.,242,253,12
+11,2022-02-06,18.319558,-66.139428,1,"Guaynabo, Guaraguao, Route 833",False,,N/A,,,N/A,,,242,253,13
+12,2022-02-06,18.279336,-66.217081,1,"Naranjito, Mulitas, Route 815 km 3.3",True,Naranjito,N/A,3.6,,N/A,,Closest station not yet installed.,242,253,14
+16,2022-02-06,18.417699,-66.523026,1,"Manatí, Route 667, Comunidad Cortés",False,,N/A,,,N/A,,,242,253,15
+14,2022-02-06,18.299843,-65.947106,2,"Trujillo Alto, Camino Los Márquez",False,,N/A,,,N/A,,,242,253,16
+17,2022-02-06,18.28113,-66.082704,2,"Aguas Buenas, Jagüeyes Abajo",False,,N/A,,,N/A,,,242,253,17
+13,2022-02-06,18.251531,-66.134421,3,Aguas Buenas,False,,N/A,,,N/A,,,242,253,18
+18,2022-02-08,18.350535,-66.016244,1,"Trujillo Alto, Route 845",False,,N/A,,,N/A,,,242,253,19
+19,2022-02-08,18.388111,-66.1765,3,"Bayamón, Santa Mónica, Calle 2.B14",False,,N/A,,,N/A,,,242,253,20
+21,2022-03-06,18.319403,-65.988184,3,"Trujillo Alto, Quebrada Negrito",False,,N/A,,,N/A,,,242,253,21
+22,2022-03-07,18.266606,-66.138312,2,"Aguas Buenas toward Bayamón, PR-174",False,,N/A,,,N/A,,,242,253,22
+24,2022-04-11,18.359916,-67.000534,1,"San Sebastián, Route 445 km 13.5, Saltos",True,Añasco,N/A,8.95,,N/A,,Closest station not installed.,242,253,23
+26,2022-05-27,18.269413,-66.54145,2,"Ciales, PR-608, Camino Los Médicos, Cialitos and Frontón",True,Ciales,N/A,8.91,,N/A,,No data available.,242,253,24
+27,2022-06-11,18.282595,-66.673732,2,"Utuado, Route 611 km 2.6",True,Utuado,no,1.38,,N/A,,,243,254,1
+28,2022-06-12,18.210538,-66.987291,1,"Las Marías, PR-408",True,Maricao,no,6.21,,N/A,,,243,254,2
+29,2022-06-30,18.229513,-67.163367,3,"Mayagüez, Algarrobos",True,Mayagüez,N/A,2.38,,N/A,,Closest station not yet installed.,243,254,3
+30,2022-07-15,18.247579,-66.312979,1,"Barranquitas, Route 771 km 9.4, Barrancas",True,Naranjito,N/A,8.81,Barranquitas,no,9.22,Naranjito station not yet installed.,243,254,4
+34.3,2022-08-20,18.096225,-66.736383,1,"Peñuelas, Jaguas, Route 386",True,Adjuntas,no,6.25,Ponce,N/A,8.21,Ponce station not yet installed.,243,254,5
+32,2022-08-20,18.269177,-67.093162,2,"Añasco, Aguas Carib, Casey",True,Añasco,N/A,5.35,Mayagüez,N/A,7.56,Closest stations not yet installed.,243,254,6
+33,2022-08-22,18.312019,-66.473743,2,"Ciales, PR-149, Jaguas",True,Ciales,yes,0.4,,N/A,,,243,254,7
+34.4,2022-08-23,18.262567,-66.902765,1,"Lares, Espino, Route 124",True,Lares,no,2.81,,N/A,,,243,254,8
+34.2,2022-08-23,18.097889,-66.641939,2,"Ponce, Tibes, PR-503",True,Ponce,N/A,2.55,Toro Negro,no,10.61,Ponce station not yet installed.,243,254,9
+34,2022-08-23,18.29294,-67.116486,3,Añasco,True,Añasco,N/A,7.5,Mayagüez,N/A,8.54,Stations not yet installed.,243,254,10
+34.1,2022-08-23,18.257734,-66.388611,3,"Orocovis, Gato",True,Ciales,yes,10.52,,N/A,,,243,254,11
+34.5,2022-08-23,18.34877,-66.973103,3,San Sebastián,True,Añasco,N/A,10.13,,N/A,,Station not yet installed.,243,254,12
+36,2022-08-25,18.285875,-67.049455,2,"Añasco, Route 109, Corcovada",True,Añasco,N/A,0.91,,N/A,,Añasco station not yet installed.,243,254,13
+37,2022-08-25,18.26543,-66.697294,3,Utuado,True,Utuado,no,4.18,,N/A,,,243,254,14
+38,2022-08-28,18.411184,-66.246292,1,"Toa Baja, PR-2, Candelaria",False,,N/A,,,N/A,,,243,254,15
+39,2022-08-30,18.276853,-66.479575,2,"Ciales, Route 615, Pozas",True,Ciales,no,4.04,,N/A,,,243,254,16
+40.2,2022-09-01,18.135478,-67.038694,2,Route 119,True,Maricao,no,4.26,,N/A,,,243,254,17
+43,2022-09-05,18.267571,-66.249584,1,"Naranjito, Route 878 km 1.2, Camino Los Matos, Anones",True,Naranjito,no,3.16,,N/A,,,243,254,18
+42,2022-09-05,18.285988,-66.251241,3,Naranjito,True,Naranjito,no,1.2,,N/A,,,243,254,19
+44.1,2022-09-06,18.274048,-66.206785,1,"Comerío and Naranjito, Route 168",True,Naranjito,no,4.9,,N/A,,,243,254,20
+44.2,2022-09-06,18.272883,-66.207061,1,"Comerío and Naranjito, Route 169",True,Naranjito,no,4.94,,N/A,,,243,254,21
+44.3,2022-09-06,18.26768,-66.206707,1,"Comerío and Naranjito, Route 170",True,Naranjito,no,5.29,,N/A,,,243,254,22
+45,2022-09-07,18.311156,-66.430472,3,"Morovis, San Lorenzo, Route 155 km 6.6",True,Ciales,yes,4.18,,N/A,,,243,254,23
+46,2022-09-11,18.11147,-66.639737,2,"Ponce, Route 503 km 4.7, Sonadora Tibes",True,Ponce,N/A,3.8,Toro Negro,no,9.55,Ponce station not yet installed.,243,254,24
+47,2022-09-14,18.277845,-66.194779,1,"Bayamón, Route 816, Barrio Nuevo",True,Naranjito,no,5.88,,N/A,,,243,254,25
+48,2022-09-14,18.088829,-66.740959,3,"Peñuelas, Barreal, Route 386",True,Adjuntas,no,6.77,Ponce,N/A,8.59,Ponce station not yet installed.,243,254,26
+50,2022-09-17,18.368465,-66.107942,1,"Guaynabo, Avenida Lopategui, Villas de Parkville 2",False,,N/A,,,N/A,,,243,254,27
+49,2022-09-17,18.215095,-65.720648,3,"Naguabo, PR-53 Expressway",True,Naguabo,no,9.05,,N/A,,,244,255,1
+51,2022-09-18,18.166744,-66.318049,1,"Barranquitas, Helechal",True,Barranquitas,no,1.92,,N/A,,,244,255,2
+51.1,2022-09-18,18.226805,-66.336418,1,"Barranquitas, Cañabón, Cuba, Route 770 km 5.3",True,Barranquitas,no,7.84,,N/A,,,244,255,3
+55,2022-09-18,18.200546,-66.070521,1,"Caguas, Turabo Arriba, Santa María, Route 7784 km 2.0",False,,N/A,,,N/A,,,244,255,4
+57,2022-09-18,18.41103,-66.247929,1,"Toa Baja, Route 2 between Las Masters and Walmart",False,,N/A,,,N/A,,,244,255,5
+53,2022-09-18,18.10191,-66.50805,2,"Villalba, PR-149, Corillo, near Junker Bernird",True,Toro Negro,no,8.59,,N/A,,,244,255,6
+54,2022-09-18,18.241391,-65.891086,2,"Juncos, PR-31",True,Naguabo,yes,10.28,,N/A,,,244,255,7
+52,2022-09-18,18.383686,-66.613488,3,"Arecibo, Sabana Hoyos",False,,N/A,,,N/A,,,244,255,8
+85,2022-09-18,18.289175,-66.271847,3,"Naranjito, Cedro Abajo",True,Naranjito,no,2.74,,N/A,,,244,255,9
+58,2022-09-19,18.344771,-66.384079,1,"Vega Baja, Almirante, Route 6617",True,Ciales,yes,9.77,,N/A,,,244,255,10
+59,2022-09-19,18.250304,-66.368983,1,"Orocovis, Mata de Caña, PR-568",False,,N/A,,,N/A,,,244,255,11
+60,2022-09-19,18.185408,-66.48057,1,"Orocovis, PR-143, La Ortiga, Bauta Abajo",True,Toro Negro,no,9.33,,N/A,,,244,255,12
+60.1,2022-09-19,18.195239,-66.473574,1,"Orocovis, La Francia, Bauta Abajo, PR-590",True,Toro Negro,no,10.42,,N/A,,,244,255,13
+63.1,2022-09-19,18.213694,-66.480112,1,"Orocovis, PR-564, Bauta Abajo, Matrullas",True,Toro Negro,no,10.75,Ciales,yes,11.01,,244,255,14
+63.2,2022-09-19,18.211183,-66.478848,1,"Orocovis, PR-590 intersection at Lake Matrullas",True,Toro Negro,no,10.75,,N/A,,,244,255,15
+63.4,2022-09-19,18.158015,-66.515061,1,"Orocovis, PR-143, Ruta Panorámica km 34, Ala de la Piedra",True,Toro Negro,no,5.19,,N/A,,,244,255,16
+64,2022-09-19,18.082258,-66.531066,1,"Juana Díaz, Route 5512, Los Rábanos, Collores",True,Toro Negro,no,9.08,,N/A,,,244,255,17
+65,2022-09-19,18.107775,-66.237816,1,"Aibonito, Route 162, Pasto and Cuyón",True,Barranquitas,no,8.06,Cayey,yes,10.42,,244,255,18
+66,2022-09-19,18.254075,-65.795067,1,"Naguabo, Route 191, Cubuy",True,Naguabo,yes,0.1,,N/A,,,244,255,19
+67,2022-09-19,18.204612,-67.112674,1,"Mayagüez, Universidad Adventista de las Antillas",True,Mayagüez,N/A,3.66,Maricao,no,9.32,Mayagüez station not yet installed.,244,255,20
+70,2022-09-19,18.243424,-66.124676,1,"Aguas Buenas, Camino Cruz Garay",False,,N/A,,,N/A,,,244,255,21
+71,2022-09-19,18.182604,-66.483883,1,"Orocovis, PR-143, La Ortiga, Bauta Abajo",True,Toro Negro,no,8.9,,N/A,,,244,255,22
+75,2022-09-19,18.203104,-66.068984,1,"Caguas, Turabo Arriba, San Rafael",False,,N/A,,,N/A,,,244,255,23
+76,2022-09-19,18.178049,-66.462893,1,"Orocovis, PR-143, La Ortiga, Bauga Abajo",True,Toro Negro,no,10.93,,N/A,,,244,255,24
+62,2022-09-19,18.236631,-66.467228,2,"Orocovis, PR-157, Mete Miedo, Damián Abajo",True,Ciales,yes,8.4,,N/A,,,245,256,1
+69,2022-09-19,18.148839,-66.940964,2,"Maricao, Route 366 km 6.2, Indiera Fría toward Monto del Estado",True,Yauco,no,6.38,Maricao,no,9.9,,245,256,2
+72,2022-09-19,18.216561,-66.591972,3,Jayuyas,True,Toro Negro,no,7.12,Utuado,no,10.14,,245,256,3
+74,2022-09-19,18.352452,-67.230511,3,"Rincón, Campo Alegre",False,,N/A,,,N/A,,,245,256,4
+77,2022-09-19,18.148921,-66.097571,3,"Cayey, Mamey, Beatriz",True,Cayey,yes,7.16,,N/A,,,245,256,5
+79,2022-09-19,18.262206,-66.400449,3,"Orocovis, Gato",True,Ciales,yes,9.2,,N/A,,,245,256,6
+83,2022-09-20,18.231582,-67.091767,1,"Mayagüez, PR-352",True,Maricao,no,9.12,,N/A,,Mayagüez and Añasco station not yet installed.,245,256,7
+84,2022-09-20,18.193076,-67.039395,1,"Mayagüez, PR-339",True,Maricao,no,2.39,,N/A,,,245,256,8
+86,2022-09-20,18.132657,-66.249345,1,"Aibonito, Calle Morovis, Parcelas Nuevas, Rabanal",True,Barranquitas,no,6.45,Cayey,yes,10.77,,245,256,9
+80,2022-09-20,18.207272,-66.39645,2,"Orocovis, PR-155",False,,N/A,,,N/A,,,245,256,10
+81,2022-09-20,18.036516,-65.882385,2,"Yabucoa, La Pica",True,Maunabo,no,2.94,Yabucoa,N/A,8.61,Yabucoa station not yet installed.,245,256,11
+82,2022-09-20,18.194721,-66.093522,2,"Caguas, La Esmeralda",False,,N/A,,,N/A,,,245,256,12
+88,2022-09-20,18.325942,-65.765109,2,"Río Grande, Yunque",True,Naguabo,yes,8.44,,N/A,,,245,256,13
+87,2022-09-20,18.089513,-66.159734,3,"Cayey, visible in the mountains",True,Cayey,yes,2.33,,N/A,,,245,256,14
+88.1,2022-09-21,18.264691,-65.794913,1,"Naguabo, Cubuy",True,Naguabo,yes,1.04,,N/A,,,245,256,15
+90,2022-09-21,18.24157,-67.091816,1,"Mayagüez, Route 352 km 4.1, El Camino Adelina, Leguizamo",True,Maricao,no,9.94,Añasco,N/A,7.31,Mayagüez and Añasco stations not yet installed.,245,256,16
+91,2022-09-21,18.265012,-66.714082,1,"Utuado, Route 123",True,Utuado,no,5.85,,N/A,,,245,256,17
+92,2022-09-21,18.192826,-67.039131,1,"Mayagüez, Route 339, Rolón and Montoso?",True,Maricao,no,2.35,,N/A,,,245,256,18
+94,2022-09-21,18.089234,-66.179082,1,"Cayey, Ruta Panorámica, Sumido",True,Cayey,yes,3.7,,N/A,,,245,256,19
+94.1,2022-09-21,18.08561,-66.177617,1,"Cayey, Ruta Panorámica, Sumido",True,Cayey,yes,3.83,,N/A,,,245,256,20
+96,2022-09-21,18.184465,-67.056049,1,"Mayagüez toward Maricao, PR-105",True,Maricao,no,2.94,Mayagüez,N/A,10.03,Mayagüez station not yet installed.,245,256,21
+83.1,2022-09-21,18.227415,-67.054343,2,"Mayagüez, PR-354",True,Maricao,no,6.5,Añasco,N/A,7.39,Mayagüez and Añasco station not yet installed.,245,256,22
+89,2022-09-21,18.210886,-66.631186,3,"Jayuya, Canalizo",True,Utuado,no,8.28,Toro Negro,no,9.2,,245,256,23
+95,2022-09-21,18.269685,-66.677927,3,"Utuado, known as Pueblito de Quitín",True,Utuado,no,2.12,,N/A,,,245,256,24
+97,2022-09-22,18.249175,-66.859538,1,"Lares, PR-128 km 52.6–54.8",True,Lares,no,2.27,,N/A,,,246,257,1
+98,2022-09-22,18.40452,-66.146599,1,"Bayamón, PR-6",False,,N/A,,,N/A,,,246,257,2
+99,2022-09-22,18.348111,-66.176845,1,"Bayamón, PR-830 km 1.6",True,Naranjito,no,9.38,,N/A,,,246,257,3
+100,2022-09-22,18.186074,-66.763214,2,"Adjuntas, PR-135 km 80",True,Adjuntas,yes,4.54,,N/A,,,246,257,4
+102,2022-09-22,18.269505,-66.397532,2,"Orocovis, PR-155, Perchas, between Morovis and Orocovis",True,Ciales,yes,9.01,,N/A,,,246,257,5
+103,2022-09-22,18.112128,-66.231791,2,"Aibonito, Ruta Panorámica, PR-7722",True,Cayey,yes,8.59,Barranquitas,no,9.32,,246,257,6
+101,2022-09-22,18.137337,-66.047567,3,"Caguas, San Salvador",True,San Lorenzo,yes,7.26,,N/A,,,246,257,7
+110,2022-09-23,18.123932,-65.985886,1,"San Lorenzo, PR-181 km 21.0",True,San Lorenzo,yes,4.17,,N/A,,,246,257,8
+111,2022-09-23,18.351446,-67.225884,1,"Rincón, PR-414",False,,N/A,,,N/A,,,246,257,9
+112,2022-09-23,18.090699,-65.945647,1,"Yabucoa, PR-920 km 2.4–2.45",True,San Lorenzo,yes,5.85,Maunabo,no,7.29,Yabucoa station not yet installed.,246,257,10
+113,2022-09-23,18.086123,-67.015,1,"San Germán, La Islita, Guamá",True,Maricao,no,9.78,,N/A,,,246,257,11
+115,2022-09-23,18.207687,-66.9738,1,"Las Marías, PR-409 km 2.3",True,Maricao,no,7.15,,N/A,,,246,257,12
+109,2022-09-23,18.257553,-65.675813,3,"Ceiba, PR-978 km 2.2",False,,N/A,,,N/A,,,246,257,13
+114,2022-09-23,18.191354,-66.592058,3,Jayuya,True,Toro Negro,no,4.73,,N/A,,,246,257,14
+117,2022-09-24,18.211483,-67.114012,1,"Route 106, just before Casa Leña",True,Maricao,no,9.75,Mayagüez,N/A,3.24,Mayagüez station not yet installed.,246,257,15
+118,2022-09-25,18.245845,-66.865486,1,"Lares, PR-128",True,Lares,no,1.66,,N/A,,,246,257,16
+119,2022-09-25,18.132317,-66.056669,1,PR-7765,True,San Lorenzo,yes,7.59,Cayey,yes,10.3,,246,257,17
+120,2022-09-25,18.261548,-65.914346,1,"Juncos, PR-185",False,,N/A,,,N/A,,,246,257,18
+122,2022-09-25,18.162333,-67.032022,1,"San Germán / Maricao, Route 119",True,Maricao,no,1.19,,N/A,,,246,257,19
+122.1,2022-09-25,18.15108,-67.035764,1,"San Germán / Maricao, Route 120",True,Maricao,no,2.49,,N/A,,,246,257,20
+120.1,2022-09-25,18.208165,-65.916251,3,"Juncos, PR-947",False,,N/A,,,N/A,,,246,257,21
+123,2022-09-26,18.129633,-66.054755,1,"Caguas, PR-7765",True,San Lorenzo,yes,7.25,Cayey,yes,10.41,,246,257,22
+125,2022-09-26,18.295447,-66.807421,1,"Utuado, PR-111 km 44.4",True,Lares,no,9.38,,N/A,,,246,257,23
+126,2022-09-27,18.230834,-66.635405,1,"Cañón Blanco, Utuado",True,Utuado,no,6.14,Toro Negro,no,11.01,,246,257,24
+128,2022-09-27,18.169181,-66.894906,1,"Maricao, PR-426",True,Yauco,no,3.58,Lares,no,8.88,,246,257,25
+130,2022-09-27,18.149327,-66.946619,1,"Maricao, PR-366",True,Yauco,no,6.98,Maricao,no,9.33,,246,257,26
+132,2022-09-27,18.328248,-67.15331,1,"Aguada toward Añasco, PR-2 km 139.2",False,,N/A,,,N/A,,,246,257,27
+133,2022-09-27,18.174009,-66.828201,1,"Lares, PR-374",True,Adjuntas,yes,7.33,Lares,no,9.93,Yauco not yet installed.,246,257,28
+134,2022-09-27,18.301008,-66.156269,1,"Bayamón, PR-812 km 8.0",True,Naranjito,no,9.59,,N/A,,,246,257,29
+126.1,2022-09-27,18.209541,-66.6456,2,"Parcelas Pons, Utuado",True,Utuado,no,8.05,Toro Negro,no,10.31,,246,257,30
+136,2022-09-28,18.053473,-66.100371,1,"Guayama, PR-7741 km 1.0, intersection with PR-742",True,Cayey,yes,8.14,,N/A,,,246,257,31
+138,2022-09-28,18.084359,-66.725561,1,"Peñuelas, Route 386 km 6.1–6.2",True,Adjuntas,no,7.97,,N/A,,Ponce station not yet installed.,246,257,32
+137,2022-09-28,18.304725,-66.174983,2,"Bayamón, PR-812 km 8.1",True,Naranjito,no,7.68,,N/A,,,247,258,1
+139,2022-09-29,18.180441,-66.896539,1,"Maricao, PR-426",True,Yauco,no,4.8,Lares,no,7.69,,247,258,2
+140,2022-09-30,18.231333,-66.491726,1,"Orocovis, PR-157",True,Ciales,no,9.29,Toro Negro,no,11.11,,247,258,3
+141,2022-10-03,18.176211,-67.026205,2,"Maricao, Route 119 km 63",True,Maricao,no,0.62,,N/A,,,247,258,4
+142,2022-10-04,18.047284,-66.722776,2,"Peñuelas, PR-385 km 1.3",True,Ponce,N/A,7.72,,N/A,,Closest station not yet installed.,247,258,5
+143,2022-10-04,18.260147,-66.751339,3,Utuado,True,Utuado,no,9.81,,N/A,,,247,258,6
+144,2022-10-05,18.328645,-67.189798,1,"Aguada, PR-411 km 7.5",False,,N/A,,,N/A,,,247,258,7
+146,2022-10-07,18.078328,-66.038183,1,"Patillas, Route 184, Real",True,San Lorenzo,yes,4.11,,N/A,,,247,258,8
+147,2022-10-07,18.205166,-67.113526,1,"Mayagüez, on the Universidad Adventista de las Antillas campus",True,Maricao,no,9.43,,N/A,,Mayagüez station not yet installed.,247,258,9
+149,2022-10-10,18.300248,-66.828999,1,"Lares, Route 134",True,Lares,no,7.98,,N/A,,,247,258,10
+150,2022-10-10,18.379219,-66.108539,1,"Guaynabo, PR-20",False,,N/A,,,N/A,,,247,258,11
+151,2022-10-11,18.322,-67.12578,1,"Añasco, Route 4403, Humatas",True,Añasco,N/A,8.6,,N/A,,Closest station not installed.,247,258,12
+152,2022-10-11,18.205997,-66.956616,1,"Las Marías, Route 409, Bucarabones",True,Maricao,no,8.67,Lares,no,9.27,,247,258,13
+153,2022-10-14,18.18065,-66.486656,1,"Orocovis, PR-143 km 38.6, La Gallera–La Ortega, Bauta Abajo",True,Toro Negro,no,8.55,,N/A,,,247,258,14
+154,2022-10-15,18.379379,-67.081958,3,Moca,True,Añasco,N/A,10.02,,N/A,,Closest station not installed.,247,258,15
+155,2022-10-16,18.296215,-66.890967,1,"Lares, Villa Borinquen and Jayal",True,Lares,no,5.41,,N/A,,,247,258,16
+156,2022-10-16,18.208495,-66.724401,1,"Adjuntas toward Utuado, Route 123 km 41.3",True,Adjuntas,no,8.28,Utuado,no,10.39,,247,258,17
+157,2022-10-17,18.120354,-66.573503,1,"Ponce, Route 511 km 10.9, Real Anón",True,Toro Negro,no,4.31,,N/A,,Ponce station not yet installed.,247,258,18
+159,2022-10-17,18.338087,-67.173355,3,"Aguada, Clotilde Chaparro",False,,N/A,,,N/A,,,247,258,19
+160,2022-10-20,18.343764,-67.104404,1,"Moca, PR-4419 km 1.1",True,Añasco,N/A,7.95,,N/A,,Closest station not installed.,247,258,20
+161,2022-10-21,18.121103,-65.966038,1,"San Lorenzo, PR-902",True,San Lorenzo,yes,5.12,,N/A,,,247,258,21
+162,2022-10-27,18.075596,-67.106156,1,"Cabo Rojo, Route 310 km 1.4–1.7, Las Quebradas",False,,N/A,,,N/A,,,247,258,22
+163,2022-10-27,18.228708,-66.971393,1,"Las Marías, Route 408",True,Maricao,no,8.79,Lares,no,9.81,,247,258,23
+164,2022-10-27,18.334012,-67.224688,1,"Rincón, Route 412 km 5.6 and 5.7, Cruces",False,,N/A,,,N/A,,,247,258,24
+165,2022-10-27,18.039785,-65.893135,2,"Yabucoa, PR-3 km 100.6, La Pica, Calabazas",True,Maunabo,no,1.9,,N/A,,Yabucoa station not yet installed.,247,258,25
+166,2022-10-27,18.210046,-66.976051,2,"Las Marías, Route 409, Palma Escrita",True,Maricao,no,7.11,,N/A,,,247,258,26
+167,2022-10-27,18.180402,-67.121461,2,"Mayagüez, Camino Los Pérez, Quebrada Grande",True,Maricao,no,9.61,,N/A,,Mayagüez station not yet installed.,248,259,1
+216,2022-10-28,18.115708,-66.253344,1,"Aibonito, Cuyón, PR-162 km 2.6",True,Barranquitas,no,7.4,Cayey,yes,10.88,,248,259,2
+169,2022-10-29,18.038592,-65.888886,2,"Yabucoa, PR-3",True,Maunabo,no,1.29,,N/A,,Yabucoa station not yet installed.,248,259,3
+170,2022-11-02,18.098153,-66.926602,2,"Sabana Grande, PR-365 km 7.1",True,Yauco,no,6.59,,N/A,,,248,259,4
+171,2022-11-03,18.263102,-66.642446,3,"Utuado, Caonillas",True,Utuado,no,2.72,,N/A,,,248,259,5
+172,2022-11-04,18.422064,-66.682135,3,"Arecibo, Bajadero, Carreras 2",False,,N/A,,,N/A,,,248,259,6
+178,2022-11-05,18.142136,-67.039699,1,"San Germán, Route 384 km 16.3, Rosario Alto",True,Maricao,no,3.56,,N/A,,,248,259,7
+179,2022-11-05,18.077231,-66.680798,1,"Peñuelas, Route 391, Rucio, La Haya",True,Ponce,N/A,2.28,,N/A,,Closest station not yet installed.,248,259,8
+179.1,2022-11-05,18.077641,-66.689148,1,"Peñuelas, Route 391, Rucio, La Haya",True,Ponce,N/A,3.13,,N/A,,Closest station not yet installed.,248,259,9
+183,2022-11-05,18.090033,-66.753912,1,"Peñuelas, Barreal, on the road to Hacienda Loyola",True,Adjuntas,yes,,,,,Ponce station not yet installed.,248,259,10
+184,2022-11-05,18.075462,-67.106173,1,"Cabo Rojo, PR-310, Las Quebradas",False,,N/A,,,N/A,,,248,259,11
+174,2022-11-05,18.204195,-66.589817,2,"Jayuya, Puerto Plata",True,Toro Negro,no,5.78,,N/A,,,248,259,12
+175,2022-11-05,18.118579,-66.571066,2,"Ponce, Route 511 km 10.8, Real Anón",True,Toro Negro,no,4.44,,N/A,,Ponce station not yet installed.,248,259,13
+176,2022-11-05,18.255,-66.394934,2,"Orocovis, Route 155, Gatos",True,Ciales,yes,10.16,,N/A,,,248,259,14
+180,2022-11-05,18.02273,-66.612649,2,"Ponce, Callejón Mora, Cantera",True,Ponce,N/A,8.36,,N/A,,Closest station not yet installed.,248,259,15
+181,2022-11-05,18.108775,-66.85222,2,"Yauco, PR-373, Naranjo",True,Yauco,no,4.63,Adjuntas,yes,9.99,,248,259,16
+182,2022-11-05,18.12206,-66.557609,2,"Juana Díaz, Route 517, San Carlos, Collores",True,Toro Negro,no,4.06,,N/A,,,248,259,17
+186,2022-11-05,18.10986,-66.152807,3,Cayey,True,Cayey,yes,,,,,,248,259,18
+185,2022-11-06,18.070745,-66.217254,1,"Autopista Luis A. Ferré, between Salinas and Cayey",True,Cayey,yes,,,,,,248,259,19
+188,2022-11-08,18.081696,-66.710725,3,"Peñuelas, Corea",True,Adjuntas,no,,,N/A,,Ponce station not yet installed.,248,259,20
+189,2022-11-09,18.223659,-66.225318,1,"Comerío, Route 156, near the Route 779 junction in Palomas Abajo",True,Naranjito,no,8.38,Barranquitas,no,10.2,,248,259,21
+190,2022-11-09,18.052328,-65.998619,3,"Patillas, Egozqie Marín",True,San Lorenzo,yes,4.1,Maunabo,no,9.61,,248,259,22
+192,2022-11-29,18.061542,-66.813634,3,"Guayanilla, Consejo Alto area",True,Adjuntas,no,,,N/A,,,248,259,23
+193,2023-02-08,18.27949,-66.25663,3,Naranjito,True,Naranjito,yes,,,,,,248,259,24
+194,2023-04-08,18.30192,-65.986964,2,"Gurabo, Los Corsinos, Route 181 km 50.4",False,,N/A,,,N/A,,,248,259,25
+195,2023-04-08,18.251628,-65.917651,2,"Juncos, Route 185, Comunidad Las 400",False,,N/A,,,N/A,,,249,260,1
+195.1,2023-04-08,18.034194,-65.833778,2,"Yabucoa, Route 901",True,Maunabo,no,,,N/A,,Yabucoa station not yet installed.,249,260,2
+195.2,2023-04-08,18.236749,-65.968466,2,"Gurabo, Route 181",False,,N/A,,,N/A,,,249,260,3
+197,2023-04-18,18.084183,-66.817757,1,"Yauco, Route 375, Sierra Alta",True,Adjuntas,no,8.73,Yauco,no,9.12,,249,260,4
+198,2023-04-28,18.245868,-66.818615,2,"Utuado, Santa Isabel",True,Lares,no,,,N/A,,,249,260,5
+199,2023-05-01,18.250513,-66.208242,2,"Comerío, Route 167 km 2",True,Naranjito,no,,,N/A,,,249,260,6
+200,2023-05-01,18.25231,-66.208626,2,"Comerío, Route 167 km 2",True,Naranjito,no,,,N/A,,,249,260,7
+202,2023-06-19,18.298365,-67.21899,1,"Rincón, Route 115",False,,N/A,,,N/A,,,249,260,8
+203,2023-06-28,18.358447,-67.08927,3,Moca,True,Añasco,N/A,8.22,,N/A,,Closest station not installed.,249,260,9
+204,2023-07-26,18.207693,-67.009707,1,"Route 106, Naranjales, Las Marías",True,Maricao,no,,,N/A,,Añasco station not installed.,249,260,10
+205,2023-08-02,18.24349,-66.278909,1,"Naranjito, PR-152",True,Naranjito,no,6.79,Barranquitas,no,8.94,,249,260,11
+208,2023-08-26,18.282967,-65.97205,2,"Gurabo, Route 181 km 51.6",False,,N/A,,,N/A,,,249,260,12
+209,2023-08-26,18.302763,-65.988512,2,"Gurabo, Route 181 km 53.4",False,,N/A,,,N/A,,,249,260,13
+210,2023-09-19,18.107777,-66.237886,2,"Cuyón, Aibonito, PR-162 km 2.6",True,Barranquitas,no,9.15,Cayey,no,9.25,,249,260,14
+211,2023-10-04,18.333518,-66.949689,1,"Salto Collazo, San Sebastián",False,,N/A,,,N/A,,,249,260,15
+212,2023-10-27,18.359789,-67.00058,1,"Route 445, Cuesta de Saltos, San Sebastián",True,Añasco,N/A,8.89,,N/A,,Closest station not installed.,249,260,16
+213,2023-11-08,18.339396,-65.69211,2,"Route 984 km 2.3, Luquillo",False,,N/A,,,N/A,,,249,260,17
+214,2023-11-27,18.052933,-67.117467,2,"Jagüey, Llanos Tuna, Cabo Rojo",False,,N/A,,,N/A,,,249,260,18

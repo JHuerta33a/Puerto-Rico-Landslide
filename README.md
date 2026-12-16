@@ -1,6 +1,6 @@
 # Rainfall, soil saturation and landslides in Puerto Rico
 
-This repository contains the inputs and Python code for **436 figures** covering 200 landslide reports and 18 monitoring stations.
+This repository contains the input data and Python code for **436 figures** covering 200 landslide reports and 18 hydrological monitoring stations.
 
 ## Data and references
 
